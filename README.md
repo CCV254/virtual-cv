@@ -1,4 +1,6 @@
-# Celumusa Vincent Mkhatshwa – Virtual CV
+# Celumusa Vincent Mkhatshwa - Virtual CV
+
+**Information Technology Professional | Software Development | Artificial Intelligence | Data Analytics & Business Intelligence | Mathematics Educator**
 
 A responsive professional portfolio website presenting my education, technical skills, academic projects, professional experience, certifications and contact information.
 
@@ -14,9 +16,15 @@ A responsive professional portfolio website presenting my education, technical s
 
 This Virtual CV was developed as a professional online portfolio to complement my traditional CV, GitHub profile and LinkedIn profile.
 
-I am a final-year Bachelor of Science in Information Technology student at North-West University and an experienced Mathematics educator. The portfolio highlights my technical skills, academic achievements, practical projects, professional experience and career interests, including software development, Power BI-supported business intelligence, database engineering, information security, artificial intelligence and Linux systems.
+I am an Information Technology professional and experienced Mathematics educator. The portfolio highlights my technical skills, academic achievements, practical projects, professional experience and career interests, including software development, Power BI-supported business intelligence, database engineering, information security, artificial intelligence and Linux systems.
 
-According to my current academic record, I have completed 328 of the required 392 qualification credits, achieved a cumulative GPA of 78.70% and recorded 22 distinctions across my studies.
+My academic record for the BSc Information Technology with Distinction at North-West University covers 2024-2026. I have completed 392/392 credits, with a cumulative academic average of 79%, a final-year academic average of 82% and 25 distinctions. The formal completion date is 15 December 2026, with graduation pending on 27 March 2027.
+
+## Technical Skills
+
+- **Data and business intelligence:** Power BI, Microsoft Excel, Excel QM, statistical analysis and decision support.
+- **Databases:** Oracle SQL, SQL Server, MySQL, PostgreSQL, SQLite and relational modelling.
+- **Systems, networking and information security:** Ubuntu Linux, Bash, Oracle VirtualBox, computer networks, operating systems and information security.
 
 ## Main Features
 
@@ -100,7 +108,7 @@ Technologies and concepts:
 - SQL
 - Database design
 - Relational modelling
-- Normalization
+- Normalisation
 - Database views
 - Queries and reporting
 
@@ -158,8 +166,8 @@ The Virtual CV website demonstrates:
 
 ### Information Technology
 
-- **Introduction to Cloud Security** — Simplilearn SkillUp (2 May 2025; introductory course completion)
-- **Introduction to Cyber Security** — Simplilearn SkillUp (1 May 2025; introductory course completion)
+- **Introduction to Cloud Security** - Simplilearn SkillUp (2 May 2025; introductory course completion)
+- **Introduction to Cyber Security** - Simplilearn SkillUp (1 May 2025; introductory course completion)
 
 ### Education, Leadership and Sport
 
@@ -168,19 +176,21 @@ The Virtual CV website demonstrates:
 - Cubroid Coding and Robotics (2024)
 - Positive Behaviour Management (2024)
 - JPSFA Coaching Course (2023)
-- 120-Hour TEFL Certificate — University of the Witwatersrand (2020)
+- 120-Hour TEFL Certificate - University of the Witwatersrand (2020)
 
 ## Academic Profile
 
-**Qualification:** Bachelor of Science in Information Technology  
+**Qualification:** BSc Information Technology with Distinction  
 **Institution:** North-West University  
-**Current status:** Final-year student  
-**Expected completion:** 2026  
+**Study period:** 2024-2026  
+**Formal completion date:** 15 December 2026  
+**Graduation pending:** 27 March 2027  
 **NQF level:** 7  
 **SAQA ID:** 73063  
-**Credits completed:** 328 of 392  
-**Current cumulative GPA:** 78.70%  
-**Recorded distinctions:** 22  
+**Completed credits:** 392/392  
+**Cumulative academic average:** 79%  
+**Final-year academic average:** 82%  
+**Total distinctions:** 25  
 
 Relevant coursework includes:
 
@@ -263,7 +273,7 @@ Accessibility features include:
 ## Professional Profiles
 
 - [GitHub Profile](https://github.com/CCV254)
-- [LinkedIn Profile](https://www.linkedin.com/in/celumusa-mkhatshwa-08054617b/)
+- [LinkedIn Profile](https://www.linkedin.com/in/celumusa-vincent-mkhatshwa-08054617b/)
 - [Live Virtual CV](https://ccv254.github.io/virtual-cv/)
 
 ## Contact
@@ -276,4 +286,4 @@ Email: [celumusa99@gmail.com](mailto:celumusa99@gmail.com)
 
 ## Author
 
-Developed by **Celumusa Vincent Mkhatshwa**, a final-year Information Technology student and experienced Mathematics educator interested in software development, data, artificial intelligence, information systems and educational technology.
+Developed by **Celumusa Vincent Mkhatshwa**, an Information Technology professional and experienced Mathematics educator interested in software development, data, artificial intelligence, information systems and educational technology.
