@@ -16,9 +16,9 @@ A responsive professional portfolio website presenting my education, technical s
 
 This Virtual CV was developed as a professional online portfolio to complement my traditional CV, GitHub profile and LinkedIn profile.
 
-I am an Information Technology professional and experienced Mathematics educator. The portfolio highlights my technical skills, academic achievements, practical projects, professional experience and career interests, including software development, Power BI-supported business intelligence, database engineering, information security, artificial intelligence and Linux systems.
+I am an Information Technology professional and experienced Mathematics educator. My practical experience and interests include software development, Artificial Intelligence, machine learning, data analytics, business intelligence, Power BI, Microsoft Excel, database engineering, computer networks, information security and Linux systems. The portfolio presents my technical skills, academic achievements, projects and professional experience.
 
-My academic record for the BSc Information Technology with Distinction at North-West University covers 2024-2026. I have completed 392/392 credits, with a cumulative academic average of 79%, a final-year academic average of 82% and 25 distinctions. The formal completion date is 15 December 2026, with graduation pending on 27 March 2027.
+My academic record for the BSc Information Technology with Distinction at North-West University covers 2024-2026 at NQF Level 7. I have completed 392/392 credits, with a cumulative academic average of 79%, a final-year academic average of 82% and 25 distinctions. Core Modules: Computer Programming (CMPG).
 
 ## Technical Skills
 
@@ -183,12 +183,11 @@ The Virtual CV website demonstrates:
 **Qualification:** BSc Information Technology with Distinction  
 **Institution:** North-West University  
 **Study period:** 2024-2026  
-**Formal completion date:** 15 December 2026  
-**Graduation pending:** 27 March 2027  
-**NQF level:** 7  
+**Qualification level:** NQF Level 7  
 **SAQA ID:** 73063  
 **Completed credits:** 392/392  
 **Cumulative academic average:** 79%  
+**Core Modules:** Computer Programming (CMPG)  
 **Final-year academic average:** 82%  
 **Total distinctions:** 25  
 
@@ -286,4 +285,4 @@ Email: [celumusa99@gmail.com](mailto:celumusa99@gmail.com)
 
 ## Author
 
-Developed by **Celumusa Vincent Mkhatshwa**, an Information Technology professional and experienced Mathematics educator interested in software development, data, artificial intelligence, information systems and educational technology.
+Developed by **Celumusa Vincent Mkhatshwa**, an Information Technology professional and experienced Mathematics educator interested in software development, data, Artificial Intelligence, information systems and educational technology.
